@@ -1,0 +1,27 @@
+# 메디엔플러스 (MedinPlus) — 검색·AI 크롤러 허용
+User-agent: *
+Allow: /
+
+# AI 검색·생성형 엔진 크롤러 (GEO) 허용
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://medinplus.kr/sitemap.xml
